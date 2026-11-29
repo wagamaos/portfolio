@@ -15,4 +15,5 @@ Open `index.html` in a browser. The page uses plain HTML and CSS and does not re
 - Education, internship experience, interests, and a supervisor testimonial
 - Contact link to the GitHub profile
 - A CV page with skills, selected projects, and a downloadable CV PDF
+- Interactive React Forms showcase (Contact & Inquiries, Student Profile Editor, and Course Feedback)
 - GitHub profile
