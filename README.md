@@ -16,4 +16,5 @@ Open `index.html` in a browser. The page uses plain HTML and CSS and does not re
 - Contact link to the GitHub profile
 - A CV page with skills, selected projects, and a downloadable CV PDF
 - Interactive React Forms showcase (Contact & Inquiries, Student Profile Editor, and Course Feedback)
+- GitHub-powered About profile (`avatar`, `bio`, `followers`) and Projects explorer powered by `src/hooks/useFetch.js` (language filtering via `useState` + `filter`, and `/projects/:name` detail view with repo info and last 3 commits)
 - GitHub profile

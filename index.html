@@ -58,6 +58,7 @@
             <h2 id="about-heading">Curious by nature.<br>Builder by practice.</h2>
             <p class="about-summary">I’m a cybersecurity student and web developer interested in building useful, interactive web projects.</p>
           </div>
+          <div id="github-about-root"></div>
         </section>
 
         <section class="section-skills" aria-labelledby="skills-heading">
@@ -125,6 +126,17 @@
                 <a class="pill-btn pill-btn-primary" href="https://github.com/wagamaos/WDP" target="_blank" rel="noopener noreferrer">View Repository <span aria-hidden="true">↗</span></a>
               </div>
             </article>
+          </div>
+
+          <div class="gh-repos-subsection">
+            <div class="work-header gh-repos-header">
+              <div>
+                <p class="section-kicker">Live from GitHub API</p>
+                <h3 class="gh-subsection-title">Repositories &amp; Language Filter<span class="hero-period">.</span></h3>
+              </div>
+              <p class="work-intro">Fetched via <code>useFetch</code> — select a language to filter or open any repository for its last 3 commits.</p>
+            </div>
+            <div id="github-projects-root"></div>
           </div>
         </section>
 
@@ -244,6 +256,8 @@
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="src/hooks/useFetch.js"></script>
+    <script type="text/babel" src="github-portfolio.js"></script>
     <script type="text/babel" src="react-forms.js"></script>
   </body>
 </html>
